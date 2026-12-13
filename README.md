@@ -27,6 +27,7 @@ En Windows 10 sale directo, sin preguntar nada.
 ### Qué hace
 - Cambia el color de una o varias carpetas desde el clic derecho
 - Colores propios, con el nombre que quieras
+- Insignias sobre la carpeta: las que trae, o tu propia imagen o emoji
 - Aplica el color también a las subcarpetas
 - Muestra tus carpetas con color y las restablece cuando quieras
 - El color se queda aunque muevas la carpeta
